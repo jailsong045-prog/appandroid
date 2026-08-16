@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="appandroid.Views.ListaProduto"
+             Title="Minhas Compras">
+    <VerticalStackLayout Padding="20" Spacing="10">
+        <Button Text="Inserir Novo Produto" Clicked="OnInsertClicked" />
+        <ListView x:Name="lst_produtos">
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <TextCell Text="{Binding Descricao}" Detail="{Binding Preco, StringFormat='R$ {0:F2}'}" />
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+    </VerticalStackLayout>
+</ContentPage>
